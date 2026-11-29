@@ -20,7 +20,8 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| [**playwright-test-automation**](https://github.com/deeppatel2899/playwright-test-automation) | UI and API test framework in Python with Playwright and pytest: page objects, API contract tests, cross-browser CI, traces and HTML reports | ✅ Active |
+| [**playwright-test-automation**](https://github.com/deeppatel2899/playwright-test-automation) | UI and API test framework in Python with Playwright and pytest: page objects, API contract tests, accessibility and visual regression checks, cross-browser CI, Allure reports | ✅ Active |
+| [**Image-Compression**](https://github.com/deeppatel2899/Image-Compression) | SVD and k-means image compression built from scratch in NumPy, with PSNR metrics, a CLI, property-based tests and CI | ✅ Active |
 | **OpenJaw** | Flight search for open-jaw trips: fly into one city, return from another, book on the airline's site | 🚧 In progress |
 
 ## 🗂️ Earlier work
@@ -29,7 +30,6 @@
 - [Score Four Game](https://github.com/deeppatel2899/Score-4-Game): 3D 4x4x4 strategy board game in C++ and Unreal Engine 4
 - [MERN-Project](https://github.com/deeppatel2899/MERN-Project): full-stack MongoDB / Express / React / Node app
 - [Road-Side-Anomaly-Detection](https://github.com/deeppatel2899/Road-Side-Anomaly-Detection-RSAD-): detecting road-side anomalies from image data
-- [Image-Compression](https://github.com/deeppatel2899/Image-Compression): image compression techniques
 
 ## 🛠️ Languages and tools
 
