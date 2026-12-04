@@ -21,7 +21,7 @@
 | Project | What it is | Status |
 |---|---|---|
 | [**playwright-test-automation**](https://github.com/deeppatel2899/playwright-test-automation) | UI and API test framework in Python with Playwright and pytest: page objects, API contract tests, accessibility and visual regression checks, cross-browser CI, Allure reports | ✅ Active |
-| [**Image-Compression**](https://github.com/deeppatel2899/Image-Compression) | SVD and k-means image compression built from scratch in NumPy, with PSNR metrics, a CLI, property-based tests and CI | ✅ Active |
+| [**Image-Compression**](https://github.com/deeppatel2899/Image-Compression) | SVD and k-means image compression built from scratch in NumPy, with a [live in-browser demo](https://deeppatel2899.github.io/Image-Compression/) running the Python package via WebAssembly, plus unit and Playwright end-to-end tests | ✅ Active |
 | **OpenJaw** | Flight search for open-jaw trips: fly into one city, return from another, book on the airline's site | 🚧 In progress |
 
 ## 🗂️ Earlier work
